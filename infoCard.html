@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Cart</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<style>
+   
+</style>
+</head>
+<body>
+    <div id="app">
+        <info-card :is-important="true">
+            <p>Very important info</p>
+        </info-card>
+        <info-card>
+            <p>Some other info</p>
+        </info-card>
+    </div>
+
+    <script type="module">
+        import infoCard from "./js/components/infoCard.js";
+
+        let app = {
+            components: {
+                'info-card': infoCard
+            },
+            
+        }
+
+        Vue.createApp(app).mount('#app');
+    </script>
+</body>
+</html>

@@ -19,13 +19,12 @@
                 <job-card @delete-job="removeJob" :job="job"></job-card>
             </div>
         </div>
-    </div>
-    <div>
-
+        <job-form @add-job="addJob"></job-form>
     </div>
 
     <script type="module">
         import searchJobListCard from "./js/components/searchJobListCard.js";
+        import jobForm from "./js/components/jobForm.js";
 
         let app = {
             data() {
@@ -45,9 +44,32 @@
                 }
             },
             components: {
-                "job-card": searchJobListCard
+                "job-card": searchJobListCard,
+                "job-form": jobForm
             },
             methods: {
+                addJob(event) {
+                    fetch('http://localhost:3000/jobs',{
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify(event)
+                    })
+                    .then(response => {
+                        if(!response.ok){
+                            throw new Error('Http error, Status: ${response.status}');
+                        }
+                        return response.json();
+                    })
+                    .then(createdJob => {
+                        this.jobs.push(createdJob);
+                    })
+                    .catch(error => {
+                        this.errorMessage = error.message;
+                    });
+                },
+                
                 getJobs() {
                     this.isLoading = true;
                     this.errorMessage = "";
