@@ -30,5 +30,60 @@
       "id": "pxMhadMPk5E"
     }
   ],
-  "$schema": "./node_modules/json-server/schema.json"
+  "clubs": [
+    {
+        "id": "1",
+        "name": "NK Osijek",
+        "stadium": "Gradski Vrt",
+        "location": "Osijek"
+    },
+    {
+        "id": "2",
+        "name": "GNK Dinamo Zagreb",
+        "stadium": "Stadion Maksimir",
+        "location": "Zagreb"
+    },
+    {
+        "id": "3",
+        "name": "HNK Hajduk Split",
+        "stadium": "Stadion Poljud",
+        "location": "Split"
+    },
+    {
+        "id": "4",
+        "name": "HNK Rijeka",
+        "stadium": "Stadion Rujevica",
+        "location": "Rijeka"
+    },
+    {
+        "id": "5",
+        "name": "NK Lokomotiva",
+        "stadium": "Stadion Kranjčevićeva",
+        "location": "Zagreb"
+    },
+    {
+        "id": "6",
+        "name": "NK Slaven Belupo",
+        "stadium": "Gradski stadion Ivan Kušek-Apaš",
+        "location": "Koprivnica"
+    },
+    {
+        "id": "7",
+        "name": "NK Istra 1961",
+        "stadium": "Stadion Aldo Drosina",
+        "location": "Pula"
+    },
+    {
+        "id": "8",
+        "name": "HNK Gorica",
+        "stadium": "Gradski stadion Velika Gorica",
+        "location": "Velika Gorica"
+    },
+    {
+        "id": "9",
+        "name": "HNK Šibenik",
+        "stadium": "Stadion Šubićevac",
+        "location": "Šibenik"
+    }
+]
 }

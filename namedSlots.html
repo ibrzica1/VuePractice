@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Cart</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<style>
+   
+</style>
+</head>
+<body>
+    <div id="app">
+        <panel-box :show-footer="false">
+            <template #header>
+                <p>Header</p>
+            </template>
+            <h1>Main Text</h1>
+            <template #footer>
+                <p>Footer</p>
+            </template>
+        </panel-box>
+    </div>
+
+    <script type="module">
+        import panelBox from "./js/components/panelBox.js";
+
+        let app = {
+            components: {
+                'panel-box': panelBox
+            },
+            
+        }
+
+        Vue.createApp(app).mount('#app');
+    </script>
+</body>
+</html>

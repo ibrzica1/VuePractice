@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filter Job Completed</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<style>
+   
+</style>
+</head>
+<body>
+    <div id="app">
+        <club-wrapper :clubs="clubs" :show-actions="showActions">
+            <template #actions>
+                <button @click="$emit('clubDelete',club.id)">DELETE</button>
+            </template>
+        </club-wrapper>
+        
+    </div>
+
+    <script type="module">
+        import clubWrapper from "./js/components/clubWrapper.js";
+
+        let app = {
+            data() {
+                return {
+                   clubs: [],
+                   showActions: true
+                }
+            },
+            computed: {
+               
+            },
+            components: {
+                "club-wrapper": clubWrapper,
+            },
+            methods: {
+                getClubs() {
+                    fetch('http://localhost:3000/clubs')
+                    .then(response => {
+                        if(!response.ok){
+                            throw new Error(`Http error, Status: ${response.status}`);
+                        }
+                        return response.json();
+                    })
+                    .then(data => {
+                        this.clubs = data;
+                    })
+                    .catch(error => {
+                        console.log(error.message);
+                    });
+                },
+                removeClub(clubId) {
+                    fetch('http://localhost:3000/clubs/'+ clubId, {
+                        method: 'DELETE'
+                    })
+                    .then(response => {
+                        if(!response.ok){
+                            throw new Error(`HTTP request failed, Status:${error.message}`);
+                        }
+                        this.clubs = this.clubs.filter(club => club.id !== clubId);
+                        return response.json();
+                    })
+                    .catch(error => {
+                        this.errorMessage = error.message;
+                    });
+                }
+            },
+            mounted() {
+                this.getClubs();
+            }
+        }
+
+        Vue.createApp(app).mount('#app');
+    </script>
+</body>
+</html>
