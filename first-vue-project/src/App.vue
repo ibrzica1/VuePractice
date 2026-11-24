@@ -1,11 +1,28 @@
 <script setup></script>
 
 <template>
-  <h1>You did it!</h1>
+  <h1>You didnt it!</h1>
   <p>
     Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
     documentation
   </p>
+  <nav>
+    <RouterLink to="/">Home</RouterLink>
+    <RouterLink to="/about">About</RouterLink>
+    <RouterLink to="/contact">Contact</RouterLink>
+  </nav>
+  <RouterView></RouterView>
 </template>
 
+
 <style scoped></style>
+fsmjkulgzhdgbglufjmh
+
+
+gjmgj
+
+
+
+fgnfjgj  tjmgjllkkhjnnglkjfflkflkmdslkmoo
+
+
