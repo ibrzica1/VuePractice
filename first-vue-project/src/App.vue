@@ -10,6 +10,7 @@
     <RouterLink to="/">Home</RouterLink>
     <RouterLink to="/about">About</RouterLink>
     <RouterLink to="/contact">Contact</RouterLink>
+    <RouterLink to="/counter">Counter</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>
