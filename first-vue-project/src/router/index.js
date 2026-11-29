@@ -3,6 +3,7 @@ import HomeView from '../views/HomeView.vue'
 import AboutView from '../views/AboutView.vue'
 import ContactView from '../views/ContactView.vue'
 import CounterView from '../views/CounterView.vue'
+import TodoView from '../views/TodoView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -26,6 +27,11 @@ const router = createRouter({
       path: "/counter",
       name: "counter",
       component: CounterView
+    },
+    {
+      path: "/todo",
+      name: "todo",
+      component: TodoView
     },
   ],
 })
