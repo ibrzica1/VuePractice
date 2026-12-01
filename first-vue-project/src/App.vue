@@ -13,6 +13,9 @@
     <RouterLink to="/counter">Counter</RouterLink>
     <RouterLink to="/todo">To do list</RouterLink>
   </nav>
+  <nav>
+    
+  </nav>
   <RouterView></RouterView>
 </template>
 
