@@ -14,7 +14,8 @@
     <RouterLink to="/todo">To do list</RouterLink>
   </nav>
   <nav>
-    
+    <RouterLink to="/confirming">Confirming</RouterLink>
+    <RouterLink to="/search-product">Search product</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>

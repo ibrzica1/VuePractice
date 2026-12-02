@@ -4,6 +4,8 @@ import AboutView from '../views/AboutView.vue'
 import ContactView from '../views/ContactView.vue'
 import CounterView from '../views/CounterView.vue'
 import TodoView from '../views/TodoView.vue'
+import ConfirmingView from '@/views/ConfirmingView.vue'
+import SearchProduct from '@/views/SearchProduct.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -32,6 +34,16 @@ const router = createRouter({
       path: "/todo",
       name: "todo",
       component: TodoView
+    },
+    {
+      path: "/confirming",
+      name: "confirming",
+      component: ConfirmingView
+    },
+    {
+      path: "/search-product",
+      name: "search product",
+      component: SearchProduct
     },
   ],
 })
