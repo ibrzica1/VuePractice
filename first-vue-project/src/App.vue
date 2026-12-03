@@ -16,6 +16,7 @@
   <nav>
     <RouterLink to="/confirming">Confirming</RouterLink>
     <RouterLink to="/search-product">Search product</RouterLink>
+    <RouterLink to="/search-box">Search box</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>

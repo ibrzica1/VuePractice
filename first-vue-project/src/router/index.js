@@ -6,6 +6,7 @@ import CounterView from '../views/CounterView.vue'
 import TodoView from '../views/TodoView.vue'
 import ConfirmingView from '@/views/ConfirmingView.vue'
 import SearchProduct from '@/views/SearchProduct.vue'
+import SearchBox from '@/views/SearchBox.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -44,6 +45,11 @@ const router = createRouter({
       path: "/search-product",
       name: "search product",
       component: SearchProduct
+    },
+    {
+      path: "/search-box",
+      name: "search box",
+      component: SearchBox
     },
   ],
 })
