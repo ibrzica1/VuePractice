@@ -18,6 +18,9 @@
     <RouterLink to="/search-product">Search product</RouterLink>
     <RouterLink to="/search-box">Search box</RouterLink>
   </nav>
+  <nav>
+    <RouterLink to="/window-width">Window width</RouterLink>
+  </nav>
   <RouterView></RouterView>
 </template>
 

@@ -7,6 +7,7 @@ import TodoView from '../views/TodoView.vue'
 import ConfirmingView from '@/views/ConfirmingView.vue'
 import SearchProduct from '@/views/SearchProduct.vue'
 import SearchBox from '@/views/SearchBox.vue'
+import WindowWidth from '@/views/WindowWidth.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -50,6 +51,11 @@ const router = createRouter({
       path: "/search-box",
       name: "search box",
       component: SearchBox
+    },
+    {
+      path: "/window-width",
+      name: "window width",
+      component: WindowWidth
     },
   ],
 })
