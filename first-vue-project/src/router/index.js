@@ -8,6 +8,7 @@ import ConfirmingView from '@/views/ConfirmingView.vue'
 import SearchProduct from '@/views/SearchProduct.vue'
 import SearchBox from '@/views/SearchBox.vue'
 import WindowWidth from '@/views/WindowWidth.vue'
+import AsyncComposable from '@/views/AsyncComposable.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -56,6 +57,11 @@ const router = createRouter({
       path: "/window-width",
       name: "window width",
       component: WindowWidth
+    },
+    {
+      path: "/async-composable",
+      name: "async composable",
+      component: AsyncComposable
     },
   ],
 })

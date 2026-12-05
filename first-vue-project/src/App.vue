@@ -20,6 +20,7 @@
   </nav>
   <nav>
     <RouterLink to="/window-width">Window width</RouterLink>
+    <RouterLink to="/async-composable">Async composable</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>
