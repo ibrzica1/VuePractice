@@ -9,6 +9,7 @@ import SearchProduct from '@/views/SearchProduct.vue'
 import SearchBox from '@/views/SearchBox.vue'
 import WindowWidth from '@/views/WindowWidth.vue'
 import AsyncComposable from '@/views/AsyncComposable.vue'
+import RegistrationView from '@/views/RegistrationView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -62,6 +63,11 @@ const router = createRouter({
       path: "/async-composable",
       name: "async composable",
       component: AsyncComposable
+    },
+    {
+      path: "/register",
+      name: "register",
+      component: RegistrationView
     },
   ],
 })

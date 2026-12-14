@@ -21,6 +21,7 @@
   <nav>
     <RouterLink to="/window-width">Window width</RouterLink>
     <RouterLink to="/async-composable">Async composable</RouterLink>
+    <RouterLink to="/register">Register</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>
