@@ -12,6 +12,7 @@ import AsyncComposable from '@/views/AsyncComposable.vue'
 import RegistrationView from '@/views/RegistrationView.vue'
 import FocusView from '@/views/FocusView.vue'
 import MessageLog from '@/views/MessageLog.vue'
+import ScrollTracker from '@/views/ScrollTracker.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -80,6 +81,11 @@ const router = createRouter({
       path: "/message-log",
       name: "message log",
       component: MessageLog
+    },
+    {
+      path: "/scroll-tracker",
+      name: "scroll tracker",
+      component: ScrollTracker
     },
   ],
 })
