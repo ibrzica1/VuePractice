@@ -3,7 +3,7 @@
 import { onMounted, ref } from 'vue';
 
     const inputSearch = ref("");
-    let width = "";
+    let width = 0;
 
     onMounted(()=>{
         inputSearch.value?.focus();

@@ -25,6 +25,7 @@
   </nav>
   <nav>
     <RouterLink to="/focus">Focus</RouterLink>
+    <RouterLink to="/message-log">Message Log</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>
