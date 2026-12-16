@@ -13,6 +13,8 @@ import RegistrationView from '@/views/RegistrationView.vue'
 import FocusView from '@/views/FocusView.vue'
 import MessageLog from '@/views/MessageLog.vue'
 import ScrollTracker from '@/views/ScrollTracker.vue'
+import Tasks2 from '@/views/Tasks2.vue'
+import Counter2View from '@/views/Counter2View.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -86,6 +88,16 @@ const router = createRouter({
       path: "/scroll-tracker",
       name: "scroll tracker",
       component: ScrollTracker
+    },
+    {
+      path: "/tasks-2",
+      name: "tasks 2",
+      component: Tasks2
+    },
+    {
+      path: "/counter2",
+      name: "counter2",
+      component: Counter2View
     },
   ],
 })

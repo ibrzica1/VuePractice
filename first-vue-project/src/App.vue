@@ -1,11 +1,13 @@
 <script setup></script>
 
 <template>
+  <a href="/tasks-2">2nd Page</a>
   <h1>You didnt it!</h1>
   <p>
     Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
     documentation
   </p>
+  <!--
   <nav>
     <RouterLink to="/">Home</RouterLink>
     <RouterLink to="/about">About</RouterLink>
@@ -27,6 +29,10 @@
     <RouterLink to="/focus">Focus</RouterLink>
     <RouterLink to="/message-log">Message Log</RouterLink>
     <RouterLink to="/scroll-tracker">Scroll tracker</RouterLink>
+  </nav>
+  --> 
+  <nav>
+    <RouterLink to="/counter2">Counter</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>
