@@ -35,6 +35,7 @@
     <RouterLink to="/counter2">Counter</RouterLink>
     <RouterLink to="/cart">Cart</RouterLink>
     <RouterLink to="/form">Form</RouterLink>
+    <RouterLink to="/sincronization">Sincronization</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>
