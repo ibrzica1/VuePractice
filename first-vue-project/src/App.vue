@@ -37,6 +37,9 @@
     <RouterLink to="/form">Form</RouterLink>
     <RouterLink to="/sincronization">Sincronization</RouterLink>
   </nav>
+  <nav>
+    <RouterLink to="/artikl-list">Artikl</RouterLink>
+  </nav>
   <RouterView></RouterView>
 </template>
 

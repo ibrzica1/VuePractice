@@ -18,6 +18,7 @@ import Counter2View from '@/views/Counter2View.vue'
 import CartView from '@/views/CartView.vue'
 import FormView from '@/views/FormView.vue'
 import SincronizationView from '@/views/SincronizationView.vue'
+import ArtiklListView from '@/views/ArtiklListView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -116,6 +117,11 @@ const router = createRouter({
       path: "/sincronization",
       name: "sincronization",
       component: SincronizationView
+    },
+    {
+      path: "/artikl-list",
+      name: "artikl list",
+      component: ArtiklListView
     },
   ],
 })
