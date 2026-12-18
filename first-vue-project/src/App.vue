@@ -39,6 +39,7 @@
   </nav>
   <nav>
     <RouterLink to="/artikl-list">Artikl</RouterLink>
+    <RouterLink to="/validation">Validation</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>
