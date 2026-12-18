@@ -41,6 +41,7 @@
     <RouterLink to="/artikl-list">Artikl</RouterLink>
     <RouterLink to="/validation">Validation</RouterLink>
     <RouterLink to="/account">Account</RouterLink>
+    <RouterLink to="/query">Query</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>
