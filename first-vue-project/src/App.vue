@@ -40,6 +40,7 @@
   <nav>
     <RouterLink to="/artikl-list">Artikl</RouterLink>
     <RouterLink to="/validation">Validation</RouterLink>
+    <RouterLink to="/account">Account</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>

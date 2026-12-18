@@ -20,6 +20,7 @@ import FormView from '@/views/FormView.vue'
 import SincronizationView from '@/views/SincronizationView.vue'
 import ArtiklListView from '@/views/ArtiklListView.vue'
 import ValidationView from '@/views/ValidationView.vue'
+import AccountView from '@/views/AccountView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -128,6 +129,11 @@ const router = createRouter({
       path: "/validation",
       name: "validation",
       component: ValidationView
+    },
+    {
+      path: "/account",
+      name: "account",
+      component: AccountView
     },
   ],
 })
