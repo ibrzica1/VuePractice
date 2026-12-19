@@ -43,6 +43,9 @@
     <RouterLink to="/account">Account</RouterLink>
     <RouterLink to="/query">Query</RouterLink>
   </nav>
+  <nav>
+    <RouterLink to="/watch-effect">Watch effect</RouterLink>
+  </nav>
   <RouterView></RouterView>
 </template>
 

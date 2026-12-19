@@ -22,6 +22,8 @@ import ArtiklListView from '@/views/ArtiklListView.vue'
 import ValidationView from '@/views/ValidationView.vue'
 import AccountView from '@/views/AccountView.vue'
 import QueryView from '@/views/QueryView.vue'
+import { watchEffect } from 'vue'
+import WatchEffectView from '@/views/WatchEffectView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -140,6 +142,11 @@ const router = createRouter({
       path: "/query",
       name: "query",
       component: QueryView
+    },
+    {
+      path: "/watch-effect",
+      name: "watch effect",
+      component: WatchEffectView
     },
   ],
 })
