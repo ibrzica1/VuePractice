@@ -30,7 +30,7 @@
     <RouterLink to="/message-log">Message Log</RouterLink>
     <RouterLink to="/scroll-tracker">Scroll tracker</RouterLink>
   </nav>
-  --> 
+  
   <nav>
     <RouterLink to="/counter2">Counter</RouterLink>
     <RouterLink to="/cart">Cart</RouterLink>
@@ -45,6 +45,10 @@
   </nav>
   <nav>
     <RouterLink to="/watch-effect">Watch effect</RouterLink>
+  </nav>
+  --> 
+  <nav>
+    <RouterLink to="/base-modal">Base modal</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>
