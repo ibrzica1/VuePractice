@@ -25,6 +25,7 @@ import QueryView from '@/views/QueryView.vue'
 import { watchEffect } from 'vue'
 import WatchEffectView from '@/views/WatchEffectView.vue'
 import BaseModalParentView from '@/views/BaseModalParentView.vue'
+import SearchFilterParentView from '@/views/SearchFilterParentView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -153,6 +154,11 @@ const router = createRouter({
       path: "/base-modal",
       name: "base modal",
       component: BaseModalParentView
+    },
+    {
+      path: "/search-filter",
+      name: "search filter",
+      component: SearchFilterParentView
     },
   ],
 })

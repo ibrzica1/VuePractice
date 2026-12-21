@@ -49,6 +49,7 @@
   --> 
   <nav>
     <RouterLink to="/base-modal">Base modal</RouterLink>
+    <RouterLink to="/search-filter">Search Filter</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>
