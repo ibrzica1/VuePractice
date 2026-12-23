@@ -26,6 +26,7 @@ import { watchEffect } from 'vue'
 import WatchEffectView from '@/views/WatchEffectView.vue'
 import BaseModalParentView from '@/views/BaseModalParentView.vue'
 import SearchFilterParentView from '@/views/SearchFilterParentView.vue'
+import TimerParentView from '@/views/TimerParentView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -159,6 +160,11 @@ const router = createRouter({
       path: "/search-filter",
       name: "search filter",
       component: SearchFilterParentView
+    },
+    {
+      path: "/timer",
+      name: "timer",
+      component: TimerParentView
     },
   ],
 })
