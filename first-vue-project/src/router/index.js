@@ -27,6 +27,7 @@ import WatchEffectView from '@/views/WatchEffectView.vue'
 import BaseModalParentView from '@/views/BaseModalParentView.vue'
 import SearchFilterParentView from '@/views/SearchFilterParentView.vue'
 import TimerParentView from '@/views/TimerParentView.vue'
+import OtpInputView from '@/views/OtpInputView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -165,6 +166,11 @@ const router = createRouter({
       path: "/timer",
       name: "timer",
       component: TimerParentView
+    },
+    {
+      path: "/otp-input",
+      name: "otp input",
+      component: OtpInputView
     },
   ],
 })

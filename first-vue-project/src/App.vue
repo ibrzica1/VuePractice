@@ -51,6 +51,7 @@
     <RouterLink to="/base-modal">Base modal</RouterLink>
     <RouterLink to="/search-filter">Search Filter</RouterLink>
     <RouterLink to="/Timer">Timer</RouterLink>
+    <RouterLink to="/otp-input">Otp Input</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>
