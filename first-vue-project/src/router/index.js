@@ -29,6 +29,7 @@ import SearchFilterParentView from '@/views/SearchFilterParentView.vue'
 import TimerParentView from '@/views/TimerParentView.vue'
 import OtpInputView from '@/views/OtpInputView.vue'
 import RateView from '@/views/RateView.vue'
+import ConfirmView from '@/views/ConfirmView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -177,6 +178,11 @@ const router = createRouter({
       path: "/rate",
       name: "rate",
       component: RateView
+    },
+    {
+      path: "/confirm",
+      name: "confirm",
+      component: ConfirmView
     },
   ],
 })

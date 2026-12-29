@@ -56,6 +56,7 @@
   --> 
   <nav>
     <RouterLink to="/rate">Rate</RouterLink>
+    <RouterLink to="/confirm">Confirm</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>
