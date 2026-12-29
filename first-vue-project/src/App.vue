@@ -46,12 +46,16 @@
   <nav>
     <RouterLink to="/watch-effect">Watch effect</RouterLink>
   </nav>
-  --> 
+  
   <nav>
     <RouterLink to="/base-modal">Base modal</RouterLink>
     <RouterLink to="/search-filter">Search Filter</RouterLink>
     <RouterLink to="/Timer">Timer</RouterLink>
     <RouterLink to="/otp-input">Otp Input</RouterLink>
+  </nav>
+  --> 
+  <nav>
+    <RouterLink to="/rate">Rate</RouterLink>
   </nav>
   <RouterView></RouterView>
 </template>

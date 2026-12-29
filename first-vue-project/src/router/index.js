@@ -28,6 +28,7 @@ import BaseModalParentView from '@/views/BaseModalParentView.vue'
 import SearchFilterParentView from '@/views/SearchFilterParentView.vue'
 import TimerParentView from '@/views/TimerParentView.vue'
 import OtpInputView from '@/views/OtpInputView.vue'
+import RateView from '@/views/RateView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -171,6 +172,11 @@ const router = createRouter({
       path: "/otp-input",
       name: "otp input",
       component: OtpInputView
+    },
+    {
+      path: "/rate",
+      name: "rate",
+      component: RateView
     },
   ],
 })
